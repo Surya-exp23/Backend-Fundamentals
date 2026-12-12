@@ -22,6 +22,9 @@ this.password=bcrypt.hash(this.password, 10)
 - Multer never buffers the whole request into memory as a blob. It pipes the incoming request stream into busboy, which emits events (field, file) as it parses the boundary-delimited chunks. 
 
 - For each file event, multer immediately calls your destination callback, then your filename callback, then opens a write stream to path.join(destination, filename) and pipes the file's data stream directly into it. This is why disk storage handles large files well — nothing large ever sits fully in RAM.
+
+---
+
  
 - Once the stream ends, multer attaches the result to req.file (single) or req.files (array/fields), with properties like fieldname, originalname, encoding, mimetype, destination, filename, path, size. 
 
