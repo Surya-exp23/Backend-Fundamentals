@@ -25,6 +25,8 @@ this.password=bcrypt.hash(this.password, 10)
 
 ---
 
+Devops learning is on way we are at the docker section we will look into the things later for this portion
+
  
 - Once the stream ends, multer attaches the result to req.file (single) or req.files (array/fields), with properties like fieldname, originalname, encoding, mimetype, destination, filename, path, size. 
 
